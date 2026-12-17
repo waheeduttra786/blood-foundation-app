@@ -1,14 +1,14 @@
 import { useEffect, useState } from 'react';
-import Header from '@/components/Header';
-import Footer from '@/components/Footer';
-import Home from '@/pages/Home';
-import BecomeDonor from '@/pages/BecomeDonor';
-import NeedBlood from '@/pages/NeedBlood';
-import FindDonors from '@/pages/FindDonors';
-import OpenRequests from '@/pages/OpenRequests';
-import Team from '@/pages/Team';
-import Admin from '@/pages/admin/Admin';
-import { useSiteSettings } from '@/lib/useSiteSettings';
+import Header from './components/Header';
+import Footer from './components/Footer';
+import Home from './pages/Home';
+import BecomeDonor from './pages/BecomeDonor';
+import NeedBlood from './pages/NeedBlood';
+import FindDonors from './pages/FindDonors';
+import OpenRequests from './pages/OpenRequests';
+import Team from './pages/Team';
+import Admin from './pages/admin/Admin';
+import { useSiteSettings } from './lib/useSiteSettings';
 
 const PUBLIC_ROUTES = ['/', '/become-donor', '/need-blood', '/find-donors', '/open-requests', '/team'];
 
