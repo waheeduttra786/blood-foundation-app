@@ -1,0 +1,17 @@
+{
+  "name": "Gunjial Quaidabad Blood Foundation",
+  "short_name": "Blood Foundation",
+  "description": "Gunjial Quaidabad Blood Foundation mobile web application for blood donation and requests.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#dc2626",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%23dc2626'/%3E%3Cpath fill='%23ffffff' d='M256 96c-6 10-144 196-144 276a144 144 0 0 0 288 0c0-80-138-266-144-276z'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
